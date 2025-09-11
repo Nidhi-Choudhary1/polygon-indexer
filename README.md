@@ -27,7 +27,7 @@ It processes raw blockchain data, extracts POL token transfers, and calculates c
 - Database: MySQL
 - Programming Language: Rust
 - Data Sources: Polygon RPC Access
----
+
  ##📂 Project Structure
  polygon-indexer/
 │
@@ -38,7 +38,7 @@ It processes raw blockchain data, extracts POL token transfers, and calculates c
 ├── .env.example # Example environment variables
 ├── .gitignore # Ignored files
 └── README.md # Project documentation
----
+
 ## ⚙️ Setup Instructions
 
 ### 1. Install Dependencies
