@@ -27,7 +27,7 @@ It processes raw blockchain data, extracts POL token transfers, and calculates c
 - Database: MySQL
 - Programming Language: Rust
 - Data Sources: Polygon RPC Access
-
+---
  ##📂 Project Structure
  polygon-indexer/
 │
@@ -38,7 +38,7 @@ It processes raw blockchain data, extracts POL token transfers, and calculates c
 ├── .env.example # Example environment variables
 ├── .gitignore # Ignored files
 └── README.md # Project documentation
-
+---
 ## ⚙️ Setup Instructions
 
 ### 1. Install Dependencies
@@ -46,7 +46,7 @@ It processes raw blockchain data, extracts POL token transfers, and calculates c
 - Install [MySQL](https://dev.mysql.com/downloads/installer/)  
 - Install [VS Code](https://code.visualstudio.com/) and the **rust-analyzer** extension  
 
-
+---
 ##2. Configure Database
 
 Run the schema file in MySQL:
@@ -54,7 +54,7 @@ Run the schema file in MySQL:
 mysql -u root -p < schema.sql
 
 This will create the required tables.
-
+---
 ##3. Configure Environment
 
 Create a .env file in the project root:
@@ -65,7 +65,7 @@ RPC_URL=https://polygon-rpc.com
 ##4. Build & Run
 cargo build
 cargo run
-
+---
 ##📝 Development Notes
 
 All environment variables must be set in .env
@@ -73,7 +73,7 @@ All environment variables must be set in .env
 Rust dependencies are managed in Cargo.toml
 
 Schema changes should be updated in schema.sql
-
+---
 ##✅ Deliverables
 
 A Rust-based Polygon indexer
@@ -83,12 +83,12 @@ MySQL schema for data persistence
 Clear documentation (this README)
 
 Ready-to-run project setup
-
+---
 ##👩‍💻 Author
 
 Nidhi Choudhary
 Polygon Indexer | Rust + MySQL
-
+---
 ## 🗄 Database Schema (MySQL)
 ```sql
 CREATE TABLE transactions (
